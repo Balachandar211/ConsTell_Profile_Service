@@ -1,12 +1,14 @@
+import asyncio
 from flask import Flask
+from .user_type import http_client
 
 
-async def create_app():
-    app = Flask(__name__)
+def create_app():
+    app = Flask(__name__, template_folder="email_templates")
 
-    from .routes import user_profile
+    from .services import user_profile
 
-    app.register_blueprint(user_profile)
+    app.register_blueprint(user_profile, url_prefix='/profile')
 
-    
+        
     return app

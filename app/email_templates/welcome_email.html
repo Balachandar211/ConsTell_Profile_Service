@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Welcome to ConsTell</title>
+  <!--[if mso]>
+  <noscript>
+    <xml><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml>
+  </noscript>
+  <![endif]-->
+</head>
+
+<body style="margin:0; padding:0; background-color:#050d1a; font-family: Georgia, 'Times New Roman', serif; -webkit-text-size-adjust:100%; -ms-text-size-adjust:100%;">
+
+  <!-- Outer wrapper -->
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"
+    style="background-color:#050d1a; background-image: radial-gradient(ellipse 120% 80% at 50% 0%, #0d1f45 0%, #05101f 55%, #020810 100%); min-height:100vh;">
+    <tr>
+      <td align="center" valign="top" style="padding: 48px 16px;">
+
+        <!-- Email card -->
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"
+          style="max-width:560px; background-color:#0c1630; border-radius:20px; border:1px solid rgba(99,152,255,0.18); overflow:hidden;
+                 box-shadow: 0 8px 40px rgba(0,0,0,0.6), 0 0 80px rgba(99,152,255,0.06);">
+
+          <!-- ── Header band ── -->
+          <tr>
+            <td align="center" style="background: linear-gradient(160deg, #0d1f45 0%, #0a1832 100%);
+                padding: 36px 32px 28px; border-bottom: 1px solid rgba(99,152,255,0.12);">
+
+              <!-- Logo circle -->
+              <div style="display:inline-block; border-radius:50%; padding:3px;
+                           background: linear-gradient(135deg, rgba(99,152,255,0.5), rgba(99,152,255,0.1));
+                           box-shadow: 0 0 32px rgba(99,152,255,0.25); margin-bottom:20px;">
+                           <a href="https://constell-puce.vercel.app/login" target="_blank" style="text-decoration: none;">
+                            <img src="https://i.ibb.co/gMV9YgRw/Constell-Logo.jpg" 
+                                alt="ConsTell" 
+                                width="90" height="90" 
+                                style="display:block; border-radius:50%; width:90px; height:90px; object-fit:cover;" />
+                          </a>
+              </div>
+
+              <!-- Brand name -->
+              <div style="font-family: 'Courier New', Courier, monospace; font-size:22px; font-weight:700;
+                           letter-spacing:0.18em; text-transform:uppercase; color:#a8c4ff;
+                           text-shadow: 0 0 20px rgba(99,152,255,0.5); margin-bottom:6px;">
+                CONSTELL
+              </div>
+
+              <!-- Constellation dots decoration -->
+              <div style="font-size:18px; letter-spacing:8px; color:rgba(99,152,255,0.35); margin-top:4px;">
+                · · ✦ · ·
+              </div>
+            </td>
+          </tr>
+
+          <!-- ── Body ── -->
+          <tr>
+            <td style="padding: 36px 40px 28px;">
+
+              <!-- Greeting -->
+              <p style="margin:0 0 6px 0; font-family:'Courier New', Courier, monospace;
+                          font-size:11px; letter-spacing:0.14em; text-transform:uppercase;
+                          color:rgba(99,152,255,0.6);">
+                Welcome aboard
+              </p>
+              <h1 style="margin:0 0 24px 0; font-family:'Courier New', Courier, monospace;
+                           font-size:26px; font-weight:700; letter-spacing:0.04em;
+                           color:#f0ead6; line-height:1.2;">
+                Hi, <span style="color:#a8c4ff;">{{ user_name }}</span> 👋
+              </h1>
+
+              <!-- Divider -->
+              <div style="height:1px; background:linear-gradient(90deg, transparent, rgba(99,152,255,0.3), transparent); margin-bottom:24px;"></div>
+
+              <!-- Body paragraphs -->
+              <p style="margin:0 0 18px 0; font-size:15px; line-height:1.8; color:rgba(224,232,255,0.78); font-weight:300;">
+                Welcome to <strong style="color:#a8c4ff; font-weight:600;">ConsTell</strong> — your new home for seamless and secure conversations.
+                We're thrilled to have you join our growing community.
+              </p>
+
+              <p style="margin:0 0 18px 0; font-size:15px; line-height:1.8; color:rgba(224,232,255,0.78); font-weight:300;">
+                ConsTell is designed to make connecting effortless. Whether you're chatting with friends,
+                collaborating with colleagues, or exploring new communities, our platform ensures a smooth,
+                reliable, and enjoyable experience.
+              </p>
+
+              <p style="margin:0 0 28px 0; font-size:15px; line-height:1.8; color:rgba(224,232,255,0.78); font-weight:300;">
+                To get started, simply log in and begin your first conversation.
+                If you ever need assistance, our support team is always ready to help.
+              </p>
+
+              <!-- CTA Button -->
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:0 auto 8px;">
+                <tr>
+                  <td align="center" style="border-radius:10px;
+                      background: linear-gradient(135deg, #4a7aff 0%, #6398ff 55%, #82b0ff 100%);
+                      box-shadow: 0 4px 20px rgba(99,152,255,0.4);">
+                    <a href="#"
+                       style="display:inline-block; padding:13px 36px;
+                              font-family:'Courier New', Courier, monospace;
+                              font-size:12px; font-weight:700; letter-spacing:0.14em;
+                              text-transform:uppercase; color:#ffffff; text-decoration:none;
+                              border-radius:10px; white-space:nowrap;">
+                      Start Exploring →
+                    </a>
+                  </td>
+                </tr>
+              </table>
+
+            </td>
+          </tr>
+
+          <!-- ── Star divider ── -->
+          <tr>
+            <td style="padding: 0 40px;">
+              <div style="height:1px; background:linear-gradient(90deg, transparent, rgba(99,152,255,0.2), transparent);"></div>
+            </td>
+          </tr>
+
+          <!-- ── Footer ── -->
+          <tr>
+            <td style="padding: 24px 40px 32px; text-align:center;">
+
+              <!-- Constellation decoration -->
+              <div style="font-size:14px; letter-spacing:10px; color:rgba(99,152,255,0.25); margin-bottom:16px;">
+                ✦ · · · ✦ · · · ✦
+              </div>
+
+              <p style="margin:0 0 4px 0; font-family:'Courier New', Courier, monospace;
+                          font-size:13px; font-weight:600; letter-spacing:0.1em;
+                          color:#a8c4ff;">
+                Team ConsTell
+              </p>
+              <p style="margin:0; font-size:11px; color:rgba(150,175,235,0.35); letter-spacing:0.06em;">
+                Navigate your constellation
+              </p>
+
+              <!-- Fine print -->
+              <p style="margin:20px 0 0; font-size:11px; line-height:1.6; color:rgba(120,145,200,0.35);">
+                You're receiving this because you created a ConsTell account.<br/>
+                If this wasn't you, please ignore this email.
+              </p>
+            </td>
+          </tr>
+
+        </table>
+        <!-- /Email card -->
+
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>

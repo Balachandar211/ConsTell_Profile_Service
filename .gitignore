@@ -1,3 +1,5 @@
 
 __pycache__/
 *.pyc
+profile_env/
+profile_docker_build.bat
